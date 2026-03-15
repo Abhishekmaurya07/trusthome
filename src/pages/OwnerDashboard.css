@@ -1,0 +1,76 @@
+.owner-page { background: var(--gray-50); min-height: 100vh; padding-bottom: 64px; }
+.owner-layout { display: grid; grid-template-columns: 1fr 320px; gap: 28px; padding-top: 32px; align-items: start; }
+
+/* ── Welcome ── */
+.owner-welcome { display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; margin-bottom: 24px; flex-wrap: wrap; }
+.owner-welcome h1 { font-size: 28px; font-weight: 800; }
+.owner-welcome p { color: var(--gray-500); font-size: 14px; margin-top: 6px; }
+.owner-free-badge { display: flex; align-items: center; gap: 10px; padding: 14px 18px; flex-shrink: 0; }
+.owner-free-badge__icon { font-size: 22px; }
+.owner-free-badge__title { font-size: 13px; font-weight: 700; color: var(--gray-900); }
+.owner-free-badge__sub { font-size: 12px; color: var(--gray-500); margin-top: 2px; }
+
+/* ── New Listing Card ── */
+.new-listing-card { padding: 28px; margin-bottom: 24px; }
+.new-listing-card__left h2 { font-size: 20px; font-weight: 800; margin-bottom: 8px; }
+.new-listing-card__left p { font-size: 14px; color: var(--gray-600); margin-bottom: 18px; max-width: 440px; }
+.new-listing-steps { display: flex; align-items: center; gap: 12px; margin-bottom: 20px; flex-wrap: wrap; }
+.new-listing-steps span { font-size: 13px; font-weight: 500; background: var(--gray-100); padding: 6px 14px; border-radius: 8px; }
+.new-listing-arrow { color: var(--gray-400); font-size: 18px; }
+.new-listing-btn { font-size: 14px; padding: 10px 22px; border-radius: var(--radius-sm); }
+
+/* ── Stats ── */
+.owner-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-bottom: 28px; }
+.stat-card { padding: 20px; }
+.stat-card__top { display: flex; align-items: flex-start; justify-content: space-between; margin-bottom: 16px; }
+.stat-card__icon { width: 40px; height: 40px; border-radius: 10px; display: flex; align-items: center; justify-content: center; font-size: 18px; }
+.stat-card__delta { font-size: 12px; font-weight: 700; color: var(--green-dark); background: var(--green-light); padding: 2px 8px; border-radius: 99px; }
+.stat-card__value { font-size: 32px; font-weight: 800; color: var(--gray-900); }
+.stat-card__label { font-size: 13px; color: var(--gray-500); margin-top: 2px; }
+
+/* ── Active Listings ── */
+.owner-listings-section { }
+.owner-listings-header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 16px; }
+.owner-listings-header h2 { font-size: 20px; font-weight: 800; }
+.owner-listings { display: flex; flex-direction: column; gap: 14px; }
+.owner-listing-card { display: grid; grid-template-columns: 120px 1fr auto; align-items: center; gap: 16px; padding: 16px; overflow: hidden; }
+.owner-listing-card img { width: 120px; height: 80px; object-fit: cover; border-radius: var(--radius-sm); flex-shrink: 0; }
+.owner-listing-card__body { flex: 1; min-width: 0; }
+.owner-listing-card__status { display: inline-block; font-size: 10px; font-weight: 700; letter-spacing: .07em; color: var(--green-dark); background: var(--green-light); padding: 2px 8px; border-radius: 99px; margin-bottom: 6px; }
+.owner-listing-card__title { font-size: 15px; font-weight: 700; }
+.owner-listing-card__loc { font-size: 12px; color: var(--gray-500); margin-top: 3px; }
+.owner-listing-card__lifestyle { display: flex; align-items: center; gap: 8px; margin-top: 10px; }
+.lifestyle-avatars { display: flex; }
+.lifestyle-avatar { width: 26px; height: 26px; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: var(--white); font-size: 11px; font-weight: 700; border: 2px solid var(--white); margin-right: -6px; }
+.owner-listing-card__lc-text { font-size: 12px; color: var(--gray-600); padding-left: 8px; }
+.owner-listing-card__actions { display: flex; flex-direction: column; gap: 8px; align-items: flex-end; flex-shrink: 0; }
+
+/* ── Sidebar Matches ── */
+.owner-sidebar { position: sticky; top: 76px; }
+.owner-matches-header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 6px; }
+.owner-matches-header h2 { font-size: 18px; font-weight: 800; }
+.owner-matches-filter { width: 32px; height: 32px; border-radius: 6px; background: var(--gray-100); color: var(--gray-600); font-size: 18px; display: flex; align-items: center; justify-content: center; }
+.owner-matches-sub { font-size: 13px; color: var(--gray-500); margin-bottom: 14px; line-height: 1.5; }
+.owner-matches { display: flex; flex-direction: column; gap: 14px; }
+.match-card { padding: 16px; display: flex; flex-direction: column; gap: 10px; }
+.match-card__top { display: flex; align-items: flex-start; gap: 10px; }
+.match-card__avatar { width: 40px; height: 40px; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: var(--white); font-size: 15px; font-weight: 800; flex-shrink: 0; }
+.match-card__info { flex: 1; min-width: 0; }
+.match-card__name { font-size: 13px; font-weight: 700; }
+.match-card__req { font-size: 12px; color: var(--gray-500); margin-top: 2px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.match-card__pct { font-size: 12px; font-weight: 700; color: var(--green-dark); background: var(--green-light); padding: 3px 8px; border-radius: 99px; white-space: nowrap; flex-shrink: 0; }
+.match-card__tags { display: flex; flex-wrap: wrap; gap: 6px; }
+.match-card__quote { font-size: 13px; color: var(--gray-600); line-height: 1.55; font-style: italic; }
+
+@media (max-width: 1024px) {
+  .owner-layout { grid-template-columns: 1fr; }
+  .owner-sidebar { position: static; }
+  .owner-matches { display: grid; grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 640px) {
+  .owner-stats { grid-template-columns: 1fr 1fr; }
+  .owner-listing-card { grid-template-columns: 90px 1fr; }
+  .owner-listing-card img { width: 90px; height: 70px; }
+  .owner-listing-card__actions { flex-direction: row; grid-column: 1 / -1; }
+  .owner-matches { grid-template-columns: 1fr; }
+}
