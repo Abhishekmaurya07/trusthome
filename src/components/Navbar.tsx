@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import { HomeIcon, MessageIcon, UserIcon, BellIcon } from './Icons';
+import { HomeIcon, BellIcon } from './Icons';
 import './Navbar.css';
 
 interface NavbarProps { variant?: 'landing' | 'app' | 'owner'; }

@@ -22,7 +22,7 @@ const STATS = [
 ];
 
 export default function OwnerDashboard() {
-  const [listings, setListings] = useState(LISTINGS);
+  const [listings] = useState(LISTINGS);
 
   return (
     <div className="owner-page">
